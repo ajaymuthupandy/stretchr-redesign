@@ -1,0 +1,18 @@
+{
+  "site": "stretchr",
+  "industry": "assisted-stretching",
+  "style": {
+    "primary": "#60 Typography-First Design",
+    "supporting": ["#29 Monochromatic UI"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Poppins"],
+  "palette": ["#000000", "#f2f1ed", "#ffffff"],
+  "hero": "full-bleed monochrome studio photograph with oversized lower-left question and compact booking control",
+  "sections": ["cinematic type hero", "split definition and price ledger", "interactive program triptych", "editorial benefits index with portrait", "studio mosaic and location switcher", "service-area image cards", "testimonial filmstrip", "partnership split", "FAQ accordion", "compact contact close"],
+  "motifs": ["rounded Stretchr wordmark geometry", "circular stretch-position line icon"],
+  "components": ["HeroScene", "AnimatedHeading", "BenefitsList", "SessionBuilder", "StudioTabs", "GestureReviews", "FaqAccordion"],
+  "header": "sticky black, original white SVG logo left, concise navigation right",
+  "footer": "compact black single-row navigation and social links"
+}

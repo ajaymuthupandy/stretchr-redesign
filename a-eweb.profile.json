@@ -1,0 +1,54 @@
+{
+  "site": "stretchr",
+  "originalUrl": "https://stretchr.com",
+  "originalDomain": "stretchr.com",
+  "siteType": "single-page",
+  "industry": "assisted-stretching",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Poppins",
+    "allowed": ["Poppins"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#000000", "#ffffff"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.34,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#60 Typography-First Design",
+    "supporting": ["#29 Monochromatic UI"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Original Poppins font, monochrome identity, real Showit assets and WhatsApp booking links.",
+    "All original pages consolidated into one scrolling page."
+  ]
+}
